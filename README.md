@@ -34,3 +34,5 @@ Scan the QR code with WhatsApp Web on your phone. Session data is stored under `
 
 - `!tagall` validates that the command is run inside a group and that the sender is an admin before broadcasting mentions.
 - The bot automatically attempts to reconnect whenever the socket is dropped for recoverable reasons and logs status updates via `pino`.
+
+Made with 💙 by Ebube Ezedimbu
